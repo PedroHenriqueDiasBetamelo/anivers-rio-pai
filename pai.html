@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Aniversário, Pai!</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url(Teaser-Uniforme-2025.png) no-repeat center center fixed;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    #btn {
+      margin-top: 40vh;
+      padding: 20px 40px;
+      font-size: 24px;
+      background-color: #007BFF;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    #btn:hover {
+      transform: scale(1.1);
+    }
+
+    #gol {
+      position: fixed;
+      top: 50%;
+      left: -300px;
+      font-size: 50px;
+      font-weight: bold;
+      white-space: nowrap;
+      color: rgb(0, 60, 255);
+      animation: golAnimation 15s forwards;
+      display: none;
+      z-index: 10;
+    }
+
+    @keyframes golAnimation {
+      to {
+        left: 400%;
+      }
+    }
+
+    #mensagem {
+      display: none;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: rgba(0, 0, 0, 0.7);
+      border-radius: 12px;
+      max-width: 800px;
+      font-size: 20px;
+      animation: fadeIn 2s forwards;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    #neymar {
+      margin-top: 20px;
+      max-width: 300px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="btn">CLIQUE AQUI</button>
+  <div id="gol">⚽ GOOOOOL!</div>
+
+  <audio id="hino" src="HINO DO SANTOS-SP.mp3"></audio>
+
+  <div id="mensagem">
+    <p>
+      Pai, é por meio desse site simples que eu fiz pra você, para te desejar feliz aniversário.<br><br>
+      Que você seja muito feliz, realize todos seus sonhos, que Deus te ilumine hoje e sempre e continue sendo esse melhor pai do mundo que você é.<br><br>
+      Você é o melhor pai que Deus poderia me dar e apesar das nossas brigas e discussões que temos às vezes pois nós dois somos chatos KKKKKKKKKKK<br><br>
+      Eu amo muito você. Curte seu dia.<br><br>
+      <strong>MELHOR PAI DO MUNDO ❤️</strong>
+    </p>
+    <img id="neymar" src="neymar-do-santos-celebra-gol-sobre-o-juventude-em-jogo-do-brasileirao-1754355092159_v2_450x450.jpg" alt="Neymar mandando coração">
+  </div>
+
+  <script>
+    const btn = document.getElementById("btn");
+    const gol = document.getElementById("gol");
+    const hino = document.getElementById("hino");
+    const mensagem = document.getElementById("mensagem");
+
+    btn.addEventListener("click", () => {
+      btn.style.display = "none";
+
+      gol.style.display = "block";
+      setTimeout(() => {
+        gol.style.display = "none";
+        hino.play();
+        mensagem.style.display = "block";
+      }, 2000);
+    });
+  </script>
+
+</body>
+</html>
